@@ -3,63 +3,63 @@
 Up to 30 of the newest active, visible listings from [Simplify and Pitt CSC](https://github.com/SimplifyJobs/Summer2027-Internships).
 Posting dates are UTC. Check the employer page for current availability.
 
-- **Meta** · Research Scientist Intern - Multimodal Agentic Post-Training · 2026-12-01
-  <https://www.metacareers.com/jobs/4748097332169551>
-- **Zoox** · Data Scientist Intern · 2026-12-01
-  <https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d/apply>
-- **Snorkel AI** · Research Internship - Human AI Systems · 2026-12-01
-  <https://job-boards.greenhouse.io/snorkelai/jobs/6275141004>
-- **Snorkel AI** · Research Intern - Open Benchmarks Red Team · 2026-12-01
-  <https://job-boards.greenhouse.io/snorkelai/jobs/6275128004>
-- **Uber Freight** · Software Engineer Intern - Summer 2027 · 2026-12-01
-  <https://job-boards.greenhouse.io/uberfreight/jobs/5476043008>
-- **Caterpillar** · Digital Test Systems Apprentice · 2026-12-01
-  <https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Digital-Test-Systems-Apprentice--Level-6_R0000401096>
-- **MarshBerry** · Data Analyst Intern · 2026-11-30
-  <https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e>
-- **Solidigm** · AI Software Engineer Intern · 2026-11-30
-  <https://jobs.smartrecruiters.com/Solidigm/744000164417609>
-- **Space Dynamics Laboratory** · Quantum-Optical Technician Intern · 2026-11-30
-  <https://spacedynamicslaboratory.applytojob.com/apply/3yNqiitYDB/QuantumOptical-Technician-Intern>
-- **University of Maine - Presque Isle** · Programmer Intern · 2026-11-30
-  <https://fa-ewca-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3420>
-- **Washington Nationals** · Major League Operations Intern · 2026-11-30
-  <https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=7ef65162-594b-488a-8eca-aae656e84b72>
-- **Texas Instruments** · Systems Engineer Intern - Edge AI · 2026-11-30
-  <https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332>
-- **Honeywell** · Software Engineer Intern · 2026-11-30
-  <https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158336>
-- **Staples** · Supply Chain Data &amp; AI Intern · 2026-11-30
-  <https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77704>
-- **BCM One** · AI Automation Intern · 2026-11-30
-  <https://bcmone.bamboohr.com/careers/628/>
-- **Toyota Research Institute** · Robotics Intern - Mobile Manipulation · 2026-11-30
-  <https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72/apply>
-- **Emergent Holdings** · Patient Experience Intern · 2026-11-30
-  <https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065>
-- **Meta** · Research Scientist Intern - Optical Metrology · 2026-11-30
-  <https://www.metacareers.com/jobs/1454731929468335>
-- **Meta** · Research Scientist Intern - AI Core Machine Learning · 2026-11-30
-  <https://www.metacareers.com/jobs/2725531314532977>
-- **Qualcomm** · Embedded Software Engineering Intern - Interim Engineering Intern - Systems · 2026-11-30
-  <https://qualcomm.eightfold.ai/careers/job/446722433802>
-- **Paccar** · Electrical Validation Engineering Intern · 2026-11-30
-  <https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/?ats=successfactors>
-- **Paccar** · Advanced Controls Automated Vehicle Diagnostics Intern 1 · 2026-11-30
-  <https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-Intern-1-WA-98273-9671/1461903933/?ats=successfactors>
-- **Paccar** · Summer Internship - Advanced Controls - Automated Vehicle Diagnostics · 2026-11-30
-  <https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-WA-98273-9671/1461903833/?ats=successfactors>
-- **Ralliant** · Software Engineer Intern · 2026-11-30
-  <https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320>
-- **Ralliant** · Software Platform Engineer Intern · 2026-11-30
-  <https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321>
-- **Amazon** · Software Developer Engineer Intern · 2026-11-30
-  <https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern>
-- **Keysight Technologies** · Applied AI Intern - RAG &amp; Agents · 2026-11-30
-  <https://jobs.keysight.com/jobs/58554?icims=1&lang=en-us>
-- **Keysight Technologies** · Signal Monitoring &amp; Signal Intelligence Intern · 2026-11-30
-  <https://jobs.keysight.com/jobs/59379?icims=1&lang=en-us>
-- **PatientPoint** · Data Governance Engineer Intern · 2026-11-30
-  <https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4758455005>
-- **KPMG** · AI Builder Intern/Co-op · 2026-11-30
-  <https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us>
+- **Amazon** · Software Engineer Intern · 2026-12-04
+  <https://amazon.jobs/en/jobs/10619681/software-engineering-intern>
+- **Synopsys** · Software Engineering Intern - Year in Industry · 2026-12-04
+  <https://synopsys.avature.net/careers/JobDetail/19805>
+- **Veolia** · Manufacturing Software Engineer Intern · 2026-12-04
+  <https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229>
+- **Toyota Research Institute** · Robotics Intern - Research Transfer and Operations · 2026-12-04
+  <https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3/apply>
+- **Toyota Research Institute** · Automated Driving Advanced Development Intern - Pre-training and Interpretability · 2026-12-04
+  <https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374/apply>
+- **Tesla** · Software Engineer Intern - Robotaxi · 2026-12-04
+  <https://www.tesla.com/careers/search/job/291830>
+- **CHIRP Robotics** · Hardware Intern - Electrical - Embedded Systems · 2026-12-04
+  <https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09/apply>
+- **Keysight Technologies** · Machine Learning Engineer Intern · 2026-12-04
+  <https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us>
+- **REGENT** · Product Strategy Intern · 2026-12-04
+  <https://jobs.ashbyhq.com/regent/0b323eda-0f0e-4e8f-bb02-d576f319c3b1/application?embed=true>
+- **Sunday Robotics** · Robotics Systems Engineer Intern · 2026-12-04
+  <https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true>
+- **Synopsys** · Research and Development Intern · 2026-12-03
+  <https://synopsys.avature.net/careers/JobDetail/19962>
+- **Microsoft** · Research Intern - AI for Digital Fabrication: Models, Materials and Machines · 2026-12-03
+  <https://apply.careers.microsoft.com/careers/job/1970393557114605>
+- **Toyota Research Institute** · Robotics Intern - Tactile Sensing · 2026-12-03
+  <https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149/apply>
+- **Toyota Research Institute** · Postdoctoral Researcher Intern - Trustworthy Learning under Uncertainty - Robotics · 2026-12-03
+  <https://jobs.lever.co/tri/9bab5af0-4687-44ec-892f-ccfe3a7e68e4/apply>
+- **Starkey** · Systems Engineering Intern – Data Analytics · 2026-12-03
+  <https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=00064537-7097-40b8-99bd-7e2aac58b816>
+- **WSP** · Web Developer Intern · 2026-12-03
+  <https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100625>
+- **Intact Insurance Specialty Solutions** · Software Developer Intern · 2026-12-03
+  <https://recruiting.ultipro.com/ONE1004ONEB/JobBoard/72fdae0d-0544-4d81-ae26-562ccfcb8266/OpportunityDetail?opportunityId=bc026cd3-5093-4037-b912-3e21fda2728a>
+- **SiMa.ai** · VLSI CAD and Design Methodologies Intern · 2026-12-03
+  <https://jobs.jobvite.com/simaai/job/o9raBfw5?nl=1&nl=1&fr=false>
+- **Sonatype** · Software Engineer Intern · 2026-12-03
+  <https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply>
+- **4AG Robotics** · Robotics Software Co-op · 2026-12-03
+  <https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077>
+- **4AG Robotics** · Multidisciplinary Data Analyst Co-op · 2026-12-03
+  <https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc>
+- **Meta** · Research Scientist Intern - Robotics Sim-to-Real Learning · 2026-12-03
+  <https://www.metacareers.com/jobs/2080894872740181>
+- **Meta** · Research Scientist Intern - Agentic Robot Policy · 2026-12-03
+  <https://www.metacareers.com/jobs/2145755106044175>
+- **Honeywell** · Product Management Intern · 2026-12-03
+  <https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518>
+- **Texas Instruments** · Product/Test Engineer Intern - Atd · 2026-12-03
+  <https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016>
+- **Vertiv** · Software Engineering Intern - Summer 2027 · 2026-12-03
+  <https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290087>
+- **Hyundai Motor Company** · ADAS Software Engineer Intern · 2026-12-03
+  <https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors>
+- **Pacific Defense** · Software Engineer Intern · 2026-12-03
+  <https://apply.workable.com/pacific-defense/j/C5EDC22A89/apply>
+- **Reyes Coca-Cola** · Data Science Intern · 2026-12-03
+  <https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us>
+- **Reyes Coca-Cola** · Data Science Intern · 2026-12-03
+  <https://jobportal.reyescocacola.com/jobs/42963?icims=1&lang=en-us>
