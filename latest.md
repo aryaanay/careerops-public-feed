@@ -3,63 +3,63 @@
 Up to 30 of the newest active, visible listings from [Simplify and Pitt CSC](https://github.com/SimplifyJobs/Summer2027-Internships).
 Posting dates are UTC. Check the employer page for current availability.
 
-- **Resources for the Future** · Summer Research Intern - Building a Climate-Related Financial Risk Dashboard · 2026-12-17
-  <https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US>
-- **Skyworks** · AI Engineering Co-op · 2026-12-17
-  <https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors>
-- **TechInsights** · Junior Data Analyst Co-op · 2026-12-17
-  <https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027>
-- **Synopsys** · Simulation and Analysis Design Intern · 2026-12-17
-  <https://synopsys.avature.net/careers/JobDetail/20126>
-- **Nokia** · Applied AI/ML Research Solutions Intern · 2026-12-17
-  <https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941>
-- **Nokia** · AI-RAN Systems Intern · 2026-12-17
-  <https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891>
-- **Intuitive Surgical** · Software Engineer Intern · 2026-12-17
-  <https://jobs.smartrecruiters.com/Intuitive/744000167742699>
-- **PhysicsX** · Research Scientist Intern · 2026-12-17
-  <https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5083341101>
-- **PhysicsX** · Research Scientist Intern · 2026-12-17
-  <https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5082903101>
-- **Planet Labs** · Radiometry Software Engineering Intern - Calibration &amp; Validation · 2026-12-17
-  <https://job-boards.greenhouse.io/planetlabs/jobs/8496900>
-- **Man Group** · Systematic Quant Researcher Intern · 2026-12-17
-  <https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101>
-- **Canada Rocket Company** · Avionics Intern - Avionics · 2026-12-17
-  <https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a>
-- **Microsoft** · Research Intern - Systems for efficient LLM inference · 2026-12-17
-  <https://apply.careers.microsoft.com/careers/job/1970393557139610>
-- **Paccar** · Data Analyst Intern · 2026-12-17
-  <https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors>
-- **Honeywell** · Full Stack Software Engineer Co-op · 2026-12-17
-  <https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306>
-- **Pearson** · Associate AI Scientist Intern - Corporate Functions · 2026-12-17
-  <https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27043>
-- **The Home Depot** · Business Operations &amp; Management Intern · 2026-12-17
-  <https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Business-Operations---Management_Req191941>
-- **NinjaHoldings** · Software Engineer Intern · 2026-12-17
-  <https://ninjaholdings.breezy.hr/p/23a015fea536/apply>
-- **NinjaHoldings** · Data Science Intern · 2026-12-17
-  <https://ninjaholdings.breezy.hr/p/85be8c78a2ba/apply>
-- **Vertiv** · AI Intern · 2026-12-17
-  <https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061>
-- **Skyworks** · Analog Mixed-Signal Integrated Circuit Design Intern · 2026-12-17
-  <https://careers.skyworksinc.com/job/Hillsboro-Analog-Mixed-Signal-Integrated-Circuit-Design-Summer-Intern-(May-Aug-'27)-OR-97006/1459492700/?ats=successfactors>
-- **Clarius Mobile Health** · Software Development Co-op · 2026-12-17
-  <https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578>
-- **Steelhead Technologies** · Software Engineer Co-op · 2026-12-17
-  <https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0>
-- **Q-Block Computing** · Embedded Systems Developer Intern · 2026-12-17
-  <https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply>
-- **GreenLancer** · Software Engineer Intern - Summer 2027 Internship · 2026-12-17
-  <https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc>
-- **Bank of Montreal** · Global Markets Analyst Intern - Quantitative · 2026-12-17
-  <https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168>
-- **Equitable Holdings** · Marketing Insights &amp; Analytics Intern · 2026-12-17
-  <https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ>
-- **Apple** · AI/ML Resident - Machine Intelligence Neural Design · 2026-12-17
-  <https://jobs.apple.com/en-us/details/200700015>
-- **Apple** · AIML Resident - Cellular Software AIML · 2026-12-17
-  <https://jobs.apple.com/en-us/details/200700440>
-- **Apple** · AI/ML Resident - Human Centered Machine Learning · 2026-12-17
-  <https://jobs.apple.com/en-us/details/200700397>
+- **Microsoft** · Research Intern - Algorithms for Inference Acceleration · 2026-12-21
+  <https://apply.careers.microsoft.com/careers/job/1970393557141678>
+- **Microsoft** · Research Intern - MSR AI Interaction and Learning · 2026-12-21
+  <https://apply.careers.microsoft.com/careers/job/1970393557141753>
+- **Port Authority NY NJ** · Business &amp; Data Analytics Intern · 2026-12-21
+  <https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false>
+- **Tesla** · Embedded Software Engineer Intern · 2026-12-21
+  <https://www.tesla.com/careers/search/job/293546>
+- **SportsMed Physical Therapy** · Data &amp; Reporting Analyst Intern · 2026-12-21
+  <https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d/apply>
+- **The Wonderful Company** · CSR Intern - Health and Wellness Data and Analytics · 2026-12-21
+  <https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968>
+- **PURIS** · Software Engineer Intern · 2026-12-21
+  <https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029>
+- **New Western Acquisitions** · Software Development Intern · 2026-12-21
+  <https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0/apply>
+- **General Motors** · Summer Intern - Research and Development, Display Optical Simulation · 2026-12-21
+  <https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740>
+- **Airbnb** · Data Science Intern - Guest &amp; Host · 2026-12-21
+  <https://careers.airbnb.com/positions/8506861?gh_jid=8506861>
+- **Henry Ford Health** · College Intern Data Analytics · 2026-12-21
+  <https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686>
+- **Motional** · Research Engineer Intern - PhD, Infrastructure · 2026-12-21
+  <https://motional.com/open-positions/?gh_jid=8240747003#/8240747003>
+- **Henry Ford Health** · Product Operations Intern - Government Products · 2026-12-21
+  <https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436>
+- **Motional** · 2027 Engineer Intern - Infrastructure, Onboard Operating System · 2026-12-21
+  <https://motional.com/open-positions/?gh_jid=8240616003#/8240616003>
+- **Westinghouse Electric Company** · Summer Intern - Advanced Sensors · 2026-12-21
+  <https://careers.westinghousenuclear.com/job/Pittsburgh-Summer-Intern-Advanced-Sensors-PA-15122/1460307700/?ats=successfactors>
+- **Kelvion** · People Analytics Intern · 2026-12-21
+  <https://jobs.smartrecruiters.com/KelvionHoldingGmbH/744000168265949>
+- **Motional** · Research Engineering Intern - Actions, Motion Planning · 2026-12-21
+  <https://motional.com/open-positions/?gh_jid=8240164003#/8240164003>
+- **Applied Research Associates** · Data Science Intern · 2026-12-21
+  <https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90>
+- **Applied Research Associates** · Data Science Intern · 2026-12-21
+  <https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=6c00780a-8285-4087-b87d-e1dc233f1643>
+- **Applied Research Associates** · Computational Science Intern · 2026-12-21
+  <https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa>
+- **Paccar** · Pricing &amp; Sales Analytics Intern · 2026-12-21
+  <https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors>
+- **Microsoft** · Applied Scientist Intern - Multi-Person Tracking · 2026-12-21
+  <https://apply.careers.microsoft.com/careers/job/1970393557140133>
+- **Marsh** · Government Health Consulting Financial Intern · 2026-12-21
+  <https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071>
+- **Motional** · Engineer Intern - Infrastructure, Data Foundry · 2026-12-21
+  <https://motional.com/open-positions/?gh_jid=8238599003#/8238599003>
+- **Motional** · Research Engineering Intern - Behaviors · 2026-12-21
+  <https://motional.com/open-positions/?gh_jid=8238532003#/8238532003>
+- **SharkNinja** · Product Development Intern · 2026-12-21
+  <https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006>
+- **ASML** · Algorithm Apps Engineer Intern · 2026-12-21
+  <https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586>
+- **ASML** · Software Engineer Intern · 2026-12-21
+  <https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361>
+- **Booz Allen** · Software Engineer Intern · 2026-12-21
+  <https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712>
+- **Baxter International** · Embedded Software Intern - R&amp;D · 2026-12-21
+  <https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1>
